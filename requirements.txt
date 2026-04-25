@@ -1,0 +1,8 @@
+flask==3.0.0
+flask-sqlalchemy==3.1.1
+flask-jwt-extended==4.6.0
+flask-cors==4.0.0
+flask-mail==0.9.1
+werkzeug==3.0.1
+sqlalchemy==2.0.28
+gunicorn==21.2.0
